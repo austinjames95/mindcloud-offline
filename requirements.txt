@@ -1,0 +1,4 @@
+kokoro-onnx>=0.4.7
+soundfile
+sounddevice
+numpy
